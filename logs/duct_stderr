@@ -1,0 +1,35 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-13 06:22:26,177 [    INFO] Validating 7 files
+2026-12-13 06:22:34,647 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:22:34,847 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:22:35,370 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:22:35,661 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:22:35,669 [    INFO] [1/7] sub-3-580nm/sub-3-580nm_ses-task3_ecephys.nwb: OK
+2026-12-13 06:22:35,680 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:22:35,750 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:22:35,801 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:22:35,989 [    INFO] [2/7] sub-postglow/sub-postglow_ses-s1_ecephys.nwb: OK
+2026-12-13 06:22:36,360 [    INFO] [3/7] sub-580nm-series/sub-580nm-series_ses-2-7_ecephys.nwb: OK
+2026-12-13 06:22:36,675 [    INFO] [4/7] sub-580-44/sub-580-44_ses-S1_ecephys.nwb: OK
+2026-12-13 06:22:36,754 [    INFO] [5/7] sub-5-580NM/sub-5-580NM_ses-33_ecephys.nwb: OK
+2026-12-13 06:22:36,766 [    INFO] [6/7] sub-6-580nm/sub-6-580nm_ses-66_ecephys.nwb: OK
+2026-12-13 06:22:36,776 [    INFO] [7/7] sub-580nm-1/sub-580nm-1_ses-0_ecephys.nwb: OK
+2026-12-13 06:22:37,530 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 7
+By severity:
+  INFO: 7
+By validator:
+  dandi: 7
+By standard:
+  DANDI-LAYOUT: 7
+2026-12-13 06:22:37,530 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-06.22.24Z-4088.log
+2026-12-13 06:22:38,086 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-06.22.38Z-7281.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
